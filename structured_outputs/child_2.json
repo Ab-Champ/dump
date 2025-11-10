@@ -1,0 +1,24 @@
+{
+    "tables": [
+        {
+            "table_id": "table_1",
+            "columns": [
+                "Employee ID",
+                "Performance",
+                "Remarks"
+            ],
+            "rows": [
+                {
+                    "row_id": 1,
+                    "Employee ID": "E-001",
+                    "Performance": "High",
+                    "Remarks": "Needs Improvement"
+                },
+                {
+                    "row_id": 2,
+                    "Employee ID": "E-002"
+                }
+            ]
+        }
+    ]
+}

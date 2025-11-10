@@ -19,9 +19,9 @@ accelerate
 # The core deep learning library. 
 # Installing torch, torchvision, and torchaudio together
 # is the best way to ensure CUDA (GPU) support is included.
-torch
-torchvision
-torchaudio
+# torch
+# torchvision
+# torchaudio
 
 # For model quantization (loading in 4-bit/8-bit) to save VRAM.
 # Highly recommended for large models like Phi-3.

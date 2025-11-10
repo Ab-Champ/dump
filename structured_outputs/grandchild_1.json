@@ -1,0 +1,51 @@
+{
+    "tables": [
+        {
+            "table_id": "grandchild_1",
+            "columns": [
+                "Month",
+                "Revenue (\u00b7)",
+                "Target Achieved%"
+            ],
+            "rows": [
+                {
+                    "row_id": 1,
+                    "Month": "Jan",
+                    "Revenue (\u00b7)": 9959,
+                    "Target Achieved%": 108
+                },
+                {
+                    "row_id": 2,
+                    "Month": "Feb",
+                    "Revenue (\u00b7)": 10014,
+                    "Target Achieved%": 101
+                },
+                {
+                    "row_id": 3,
+                    "Month": "Mar",
+                    "Revenue (\u00b7)": 9971,
+                    "Target Achieved%": 82
+                },
+                {
+                    "row_id": 4,
+                    "Month": "Apr",
+                    "Revenue (\u00b7)": 11209,
+                    "Target Achieved%": 85
+                },
+                {
+                    "row_id": 5,
+                    "Month": "May",
+                    "Revenue (\u00b7)": 13549,
+                    "Target Achieved%": 85
+                },
+                {
+                    "row_id": 6,
+                    "Month": "Jun",
+                    "Revenue (\u00b7)": 8899,
+                    "Target Achieved%": 97
+                }
+            ]
+        }
+    ],
+    "non_tabular_summary": "The provided text contains a table with monthly revenue and target achievement percentages for grandchild_1.pdf."
+}
