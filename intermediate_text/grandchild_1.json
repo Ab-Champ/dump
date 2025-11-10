@@ -1,0 +1,11 @@
+{
+  "pdf_name": "grandchild_1.pdf",
+  "parent": "child_1.pdf",
+  "path": "extracted_pdfs\\grandchild_1.pdf",
+  "pages": [
+    {
+      "page_number": 1,
+      "text": "Table for grandchild_1.pdf\nMonth\nRevenue (\u00b7)\nTarget Achieved%\nJan\n9959\n108\nFeb\n10014\n101\nMar\n9971\n82\nApr\n11209\n85\nMay\n13549\n85\nJun\n8899\n97\n"
+    }
+  ]
+}

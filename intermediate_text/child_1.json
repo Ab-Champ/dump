@@ -1,0 +1,11 @@
+{
+  "pdf_name": "child_1.pdf",
+  "parent": "main.pdf",
+  "path": "extracted_pdfs\\child_1.pdf",
+  "pages": [
+    {
+      "page_number": 1,
+      "text": "Table for child_1.pdf\nRegion\nRevenue\nGrowth%\nNorth\n130700\n22\nSouth\n145066\n24\nEast\n88132\n7\nWest\n140886\n24\n"
+    }
+  ]
+}

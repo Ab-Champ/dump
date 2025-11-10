@@ -1,0 +1,35 @@
+# --- 1. Core Project Libraries ---
+
+# For Phase 1: PDF text and embedded file extraction
+PyMuPDF
+
+# For Phase 3/4: The LLM orchestration framework
+langchain
+langchain-huggingface
+
+# For Phase 3/4: Runs the local Hugging Face model (Phi-3)
+transformers
+
+# For Phase 3/4: Required by transformers for model loading (device_map="auto")
+accelerate
+
+
+# --- 2. GPU & Performance Libraries (Recommended) ---
+
+# The core deep learning library. 
+# Installing torch, torchvision, and torchaudio together
+# is the best way to ensure CUDA (GPU) support is included.
+torch
+torchvision
+torchaudio
+
+# For model quantization (loading in 4-bit/8-bit) to save VRAM.
+# Highly recommended for large models like Phi-3.
+bitsandbytes
+
+# For fast attention, as recommended by your error log.
+# This will significantly speed up Phi-3, especially with long documents.
+# flash-attn
+
+# A common dependency for advanced transformer models and flash-attn
+einops

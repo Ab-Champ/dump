@@ -1,0 +1,11 @@
+{
+  "pdf_name": "child_2.pdf",
+  "parent": "main.pdf",
+  "path": "extracted_pdfs\\child_2.pdf",
+  "pages": [
+    {
+      "page_number": 1,
+      "text": "Table for child_2.pdf\nEmployee ID\nPerformance\nRemarks\nE-001\nHigh\nNeeds Improvement\nE-002\nHigh\nGood\nE-003\nHigh\nNeeds Improvement\nE-004\nLow\nGood\nE-005\nLow\nGood\nE-006\nLow\nGood\nE-007\nLow\nAverage\nE-008\nMedium\nAverage\nE-009\nLow\nNeeds Improvement\nE-010\nHigh\nGood\n"
+    }
+  ]
+}

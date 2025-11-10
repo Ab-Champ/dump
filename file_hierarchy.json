@@ -1,0 +1,38 @@
+{
+  "pdf_name": "main.pdf",
+  "parent": "null",
+  "path": "input/main.pdf",
+  "intermediate_json": "intermediate_text\\main.json",
+  "children": [
+    {
+      "pdf_name": "child_1.pdf",
+      "parent": "main.pdf",
+      "path": "extracted_pdfs\\child_1.pdf",
+      "intermediate_json": "intermediate_text\\child_1.json",
+      "children": [
+        {
+          "pdf_name": "grandchild_1.pdf",
+          "parent": "child_1.pdf",
+          "path": "extracted_pdfs\\grandchild_1.pdf",
+          "intermediate_json": "intermediate_text\\grandchild_1.json",
+          "children": []
+        }
+      ]
+    },
+    {
+      "pdf_name": "child_2.pdf",
+      "parent": "main.pdf",
+      "path": "extracted_pdfs\\child_2.pdf",
+      "intermediate_json": "intermediate_text\\child_2.json",
+      "children": [
+        {
+          "pdf_name": "grandchild_2.pdf",
+          "parent": "child_2.pdf",
+          "path": "extracted_pdfs\\grandchild_2.pdf",
+          "intermediate_json": "intermediate_text\\grandchild_2.json",
+          "children": []
+        }
+      ]
+    }
+  ]
+}

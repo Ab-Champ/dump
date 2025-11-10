@@ -1,0 +1,15 @@
+{
+  "pdf_name": "main.pdf",
+  "parent": "null",
+  "path": "input/main.pdf",
+  "pages": [
+    {
+      "page_number": 1,
+      "text": "Table for main.pdf\nID\nName\nRegion\nSales\nDetails\n1\nEva\nWest\n239\nAverage\n2\nAlice\nSouth\n224\nExcellent\n3\nEva\nNorth\n95\nPoor\n4\nDavid\nNorth\n155\nPoor\n5\nDavid\nWest\n235\nExcellent\n6\nBob\nNorth\n163\nGood\n7\nCharlie\nSouth\n187\nPoor\n8\nDavid\nSouth\n218\nAverage\n9\nCharlie\nNorth\n242\nExcellent\n10\nCharlie\nWest\n167\nAverage\n11\nBob\nWest\n207\nExcellent\n12\nCharlie\nSouth\n131\nExcellent\n13\nCharlie\nEast\n87\nExcellent\n14\nDavid\nSouth\n194\nGood\n15\nAlice\nEast\n161\nAverage\n16\nCharlie\nSouth\n107\nExcellent\n17\nAlice\nSouth\n208\nPoor\n18\nBob\nEast\n87\nPoor\n19\nCharlie\nEast\n115\nExcellent\n20\nCharlie\nNorth\n138\nAverage\n21\nEva\nSouth\n135\nAverage\n22\nEva\nSouth\n211\nGood\n23\nDavid\nSouth\n124\nExcellent\n24\nDavid\nNorth\n225\nGood\n25\nEva\nSouth\n236\nGood\n26\nDavid\nEast\n94\nGood\n27\nEva\nEast\n108\nPoor\n28\nEva\nWest\n86\nGood\n29\nEva\nWest\n93\nAverage\n30\nAlice\nWest\n149\nExcellent\n31\nCharlie\nEast\n220\nPoor\n32\nDavid\nNorth\n125\nGood\n33\nCharlie\nNorth\n241\nExcellent\n34\nCharlie\nSouth\n130\nPoor\n35\nEva\nNorth\n91\nAverage\n36\nEva\nSouth\n171\nGood\n37\nCharlie\nWest\n149\nAverage\n38\nDavid\nSouth\n194\nGood\n39\nCharlie\nEast\n219\nGood\n40\nBob\nEast\n188\nGood\n41\nAlice\nSouth\n217\nGood\n42\nBob\nNorth\n180\nAverage\n43\nBob\nEast\n181\nAverage\n44\nBob\nNorth\n198\nGood\n45\nBob\nNorth\n213\nGood\n46\nEva\nEast\n202\nGood\n47\nCharlie\nSouth\n86\nPoor\n48\nBob\nNorth\n124\nExcellent\n49\nBob\nSouth\n141\nPoor\n50\nBob\nEast\n212\nExcellent\n"
+    },
+    {
+      "page_number": 2,
+      "text": "Summary and Insights\nThis page contains a brief textual summary of performance across regions.\nOverall, the sales figures show consistent performance with occasional dips in certain areas. Further investig\nKey Observations:\n- High performance in South region.\n- Consistent quality in delivery.\n- Opportunities for training in underperforming teams.\n"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "pdf_name": "grandchild_2.pdf",
+  "parent": "child_2.pdf",
+  "path": "extracted_pdfs\\grandchild_2.pdf",
+  "pages": [
+    {
+      "page_number": 1,
+      "text": "Table for grandchild_2.pdf\nMetric\nScore\nManager\nTeamwork\n79\nRaj\nDelivery\n90\nAmit\nQuality\n91\nAmit\nCommunication\n71\nRaj\n"
+    }
+  ]
+}
